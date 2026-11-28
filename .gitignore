@@ -1,0 +1,6 @@
+weights/
+data/
+__pycache__/
+*.pyc
+*.SEN3/
+*.log
