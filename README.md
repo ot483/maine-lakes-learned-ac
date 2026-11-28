@@ -2,7 +2,7 @@
 
 Code for:
 
-> Tal, O., Boss, E. (2026). *A foundation model for atmospheric correction enables statewide water-quality retrieval over optically
+> Tal, O., Gray, P., Haëntjens, N., Boss, E. (2026). *A foundation model for atmospheric correction enables statewide water-quality retrieval over optically
 > complex inland lakes in Maine*. [journal, DOI to be inserted]
 
 The learned atmospheric correction maps Sentinel-3 OLCI top-of-atmosphere reflectance, ancillary meteorology and solar geometry to
